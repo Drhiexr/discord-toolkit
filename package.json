@@ -1,1 +1,14 @@
 
+{
+  "name": "discord-toolkit",
+  "version": "1.0.0",
+  "description": "Free and open-source Discord bot toolkit",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.20.0",
+    "dotenv": "^16.5.0"
+  }
+}
